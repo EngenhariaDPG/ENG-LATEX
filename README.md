@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="recursos/icone64.png" width="64" alt="Eng LaTeX">
+  <img src="web/src/icone.svg" width="96" alt="Eng LaTeX">
 </p>
 
 <h1 align="center">Eng LaTeX</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="release/EngLaTeX-1.2-Windows.zip"><b>⬇ Baixar o Eng LaTeX 1.2 para Windows (.zip)</b></a>
+  <a href="release/EngLaTeX-1.2.1-Windows.zip"><b>⬇ Baixar o Eng LaTeX 1.2.1 para Windows (.zip)</b></a>
 </p>
 
 ---
@@ -32,7 +32,7 @@
 
 ## 1. Para quem só quer usar
 
-1. Baixe **[release/EngLaTeX-1.2-Windows.zip](release/EngLaTeX-1.2-Windows.zip)**.
+1. Baixe **[release/EngLaTeX-1.2.1-Windows.zip](release/EngLaTeX-1.2.1-Windows.zip)**.
 2. Descompacte a pasta inteira (ex.: `C:\EngLaTeX`). Não tire o `EngLaTeX.exe` de dentro dela.
 3. Abra o `EngLaTeX.exe`.
 
@@ -147,7 +147,7 @@ O manual completo de uso está em [`docs/LEIA-ME.txt`](docs/LEIA-ME.txt) e tamb�
 ├── ferramentas/
 │   └── empacotar.sh             monta o pacote de distribuição .zip
 └── release/
-    └── EngLaTeX-1.2-Windows.zip pacote pronto para uso
+    └── EngLaTeX-1.2.1-Windows.zip pacote pronto para uso
 ```
 
 ## 5. Como compilar

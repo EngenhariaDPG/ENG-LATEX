@@ -1,4 +1,4 @@
-ENG LATEX 1.2 - editor LaTeX offline no estilo do Overleaf
+ENG LATEX 1.2.1 - editor LaTeX offline no estilo do Overleaf
 ============================================================
 
 COMO USAR
@@ -92,6 +92,12 @@ procedimentos, planos de rigging... que são emitidos várias vezes
    O modelo "Memorial de cálculo" já mostra \var{revisao} no cabeçalho.
 Excluir uma revisão ou um documento manda para a Lixeira.
 
+
+NOVIDADES DA VERSÃO 1.2.1
+-------------------------
+- Ícone próprio do Eng LaTeX (folha com a barra invertida "\" e as chaves "{ }"
+  dos comandos LaTeX), no padrão da suíte Eng. Aparece no .exe, na janela, na
+  barra de tarefas, nos atalhos e no Eng Launcher.
 
 NOVIDADES DA VERSÃO 1.2
 -----------------------
